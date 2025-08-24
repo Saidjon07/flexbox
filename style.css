@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box{
+ background-color: rgba(153, 93, 181, 1);
+ width: 250px;
+ height: 250px;
+ border-radius: 8px;
+ padding: 8px;
+ border: 1px solid black;
+}
+.boxes{
+    
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+
+    width: 1200px;
+    padding: 30px;
+    margin: 0 auto; 
+}
+
+.gold{
+    background-color: rgba(247, 148, 31, 1);
+    width: 50px;
+    height: 50px;
+    border-radius: 8px; 
+    border: 1px solid black;
+}
+
+.box1{
+    display: flex;
+    gap: 8px;
+
+}
+
+.box2{
+   display: flex;
+    gap: 8px;  
+    flex-direction: column;
+}
+
+.box3{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    
+}
+
+.box4{
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+}
+.box5{
+    display: flex;
+    gap: 8px;
+}
+
+.box6{
+    display: flex;
+    gap:8px;
+    justify-content: end;
+}
+
+.box7{
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+.box8{
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+}
+
+.box9{
+    display: flex;
+    gap: 8px;
+
+}
+
+.box10{
+    display: flex;
+    gap: 8px;
+    align-items: end;
+}
+
+.box11{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.box12{
+    display: flex;
+    gap: 8px;
+    justify-content: space-around;
+}
